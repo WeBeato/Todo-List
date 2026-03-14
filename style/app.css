@@ -1,0 +1,69 @@
+html{
+    box-sizing: border-box;
+}
+*{
+    box-sizing: inherit;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Segoe UI';
+}
+.wrapper{
+    width: 65%;
+    box-shadow: 0 0 25px #4A148C;
+    border-radius: 20px;
+    padding: 20px 35px;
+}
+.title{
+    margin-top: 0;
+}
+.list{
+    padding-left: 0;
+    list-style-type: none;
+}
+.list__item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 0 10px #4A148C;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    position: relative;
+}
+.list__item h3{
+    margin: 0;
+    position: relative;
+}
+.add-list{
+    margin-top: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+.input{
+    margin: 0;
+    width: 60%;
+    padding: 10px;
+    border-radius: 20px;
+    outline: none;
+}
+.btn{
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color: #5a14af;
+    color: #fff;
+    width: 30%;
+    padding: 8px 0;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 100ms;
+}
+.btn:hover{
+    background-color: #4A148C;
+}
